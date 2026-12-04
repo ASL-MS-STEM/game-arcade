@@ -8,5 +8,109 @@ window.GAMES = [
     "controls": "Enter to start · Arrows/WASD move · Space jumps",
     "credits": "",
     "thumb": "thumbs/llama_run.png"
+  },
+  {
+    "folder": "hallway_chase",
+    "title": "Hallway Chase",
+    "student": "Ben D.",
+    "controls": "Space skips the intro · Up/Down change lane · Right or Space jumps · Left or S slides · Enter to play again",
+    "credits": "",
+    "thumb": "thumbs/hallway_chase.png"
+  },
+  {
+    "folder": "eagle_city_drive",
+    "title": "Eagle City Drive",
+    "student": "Griff H.",
+    "controls": "Left/Right pick a car · Enter to start · W/S or Up/Down drive · A/D or Left/Right steer · Space drifts · Shift boosts · M map · P pause",
+    "credits": "",
+    "thumb": "thumbs/eagle_city_drive.png"
+  },
+  {
+    "folder": "nutmeg_hibernation",
+    "title": "Preparing Nutmeg for Hibernation",
+    "student": "Madeleine G.",
+    "controls": "Click a level or Arrows + Enter · Right arrow runs · Up/Space jumps · P pauses · M mutes",
+    "credits": "",
+    "thumb": "thumbs/nutmeg_hibernation.png"
+  },
+  {
+    "folder": "penguin_parkour",
+    "title": "Penguin Parkour",
+    "student": "Noor K.",
+    "controls": "Click a door, then a level · Right/D move · Space/Up/W jump · Esc pauses",
+    "credits": "",
+    "thumb": "thumbs/penguin_parkour.png"
+  },
+  {
+    "folder": "eagle_rabbit_tag",
+    "title": "Eagle & Rabbit Tag",
+    "student": "Or S.",
+    "controls": "2 players · Each types a name + password, Enter · P1 press R, P2 press Enter to start · P1: A/D move, W jump · P2: Left/Right move, Up jump · Esc back to menu",
+    "credits": "Music: Game Music Loop 6 by XtremeFreddy (Pixabay)",
+    "thumb": "thumbs/eagle_rabbit_tag.png"
+  },
+  {
+    "folder": "math_trail",
+    "title": "Math Trail",
+    "student": "Rayan N.",
+    "controls": "Enter/Z to choose · Arrows/WASD walk · X back · Esc/P pause",
+    "credits": "",
+    "thumb": "thumbs/math_trail.png"
+  },
+  {
+    "folder": "hall_pass",
+    "title": "Hall Pass",
+    "student": "Sadie F.",
+    "controls": "Click or Enter to start · Click a door · Arrows/A/D run · Space/Up/W jump · Drag across words in the word search · Esc back to hallway",
+    "credits": "",
+    "thumb": "thumbs/hall_pass.png"
+  },
+  {
+    "folder": "sky_island_birds",
+    "title": "Sky Island Birds",
+    "student": "Sifat V.",
+    "controls": "Click START · A/D or Arrows move · Up/W flap · Down/S dive · E eat · C cook · Q drink · Space throws a peel · R lobby",
+    "credits": "",
+    "thumb": "thumbs/sky_island_birds.png"
+  },
+  {
+    "folder": "eagle_rampage",
+    "title": "ASL Eagle Rampage",
+    "student": "Theo K.",
+    "controls": "Click a mode, then START · W pedal · S brake · A/D lean · 1-9 tricks in the air · M menu",
+    "credits": "",
+    "thumb": "thumbs/eagle_rampage.png"
+  },
+  {
+    "folder": "score_hero",
+    "title": "Score Hero",
+    "student": "Vir J.",
+    "controls": "Click the yellow match to start · WASD move · Drag a line to pass · Space to shoot, then drag from the ball · J feint/switch · K juggle/tackle",
+    "credits": "",
+    "thumb": "thumbs/score_hero.png"
+  },
+  {
+    "folder": "star_patrol",
+    "title": "Star Patrol",
+    "student": "Yoav S.",
+    "controls": "Click PLAY or press Enter · Arrows/WASD move (double-tap = 2x) · Space shoots · M missile · Esc leaves the Base",
+    "credits": "",
+    "thumb": "thumbs/star_patrol.png"
+  },
+  {
+    "folder": "dog_park_platformer",
+    "title": "Dog Park Platformer",
+    "student": "Zoe M.",
+    "controls": "Arrows/A-D move · Space/Up jumps · Enter calls the eagle (5 bones) · R restarts",
+    "credits": "",
+    "thumb": "thumbs/dog_park_platformer.png"
+  },
+  {
+    "folder": "eagle_ski_park",
+    "title": "Eagle Ski Park",
+    "student": "Leander T.",
+    "controls": "Left/Right pick a run · Enter to start · A/D carve · S + A/D hard turn · W crouch · Space (hold) jump · E speed boost · In the air: W/S flips, A/D spins · L locker · R restart · M menu",
+    "credits": "",
+    "thumb": "thumbs/eagle_ski_park.png"
   }
 ];

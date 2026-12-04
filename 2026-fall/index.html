@@ -29,7 +29,7 @@
           transition: transform .15s ease, border-color .15s ease; }
   .card:hover, .card:focus-visible { transform: translateY(-3px); border-color: var(--accent); outline: none; }
   .thumb { position: relative; aspect-ratio: 16 / 10; background: #23262b; }
-  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; image-rendering: pixelated; }
+  .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; image-rendering: pixelated; }
   .thumb .fallback { position: absolute; inset: 0; display: grid; place-items: center; padding: 12px;
                      color: #fff; font-weight: 700; font-size: 1.3rem; text-align: center;
                      background: linear-gradient(135deg, #3a4ccf, #8d3fcf); }
