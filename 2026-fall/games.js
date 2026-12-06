@@ -112,5 +112,13 @@ window.GAMES = [
     "controls": "Left/Right pick a run · Enter to start · A/D carve · S + A/D hard turn · W crouch · Space (hold) jump · E speed boost · In the air: W/S flips, A/D spins · L locker · R restart · M menu",
     "credits": "",
     "thumb": "thumbs/eagle_ski_park.png"
+  },
+  {
+    "folder": "eagle_sky_game",
+    "title": "Eagle Sky Game",
+    "student": "Roy G.",
+    "controls": "Up/Down + Enter on the home screen · Type your name, Enter · Space/Up flap · Left/Right or A/D steer · S shop · R restart · H home",
+    "credits": "",
+    "thumb": "thumbs/eagle_sky_game.png"
   }
 ];
